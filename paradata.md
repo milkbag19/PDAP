@@ -19,7 +19,7 @@
 
 
 # build a one-page website to communicate your findings
-Website page can be found as nature_exhibits_findings.html with graphs and the like.
+Website page can be found as nature_exhibits_findings.html with graphs and the like and is hosted at https://milkbag19.github.io/PDAP/src/nature_exhibits_findings.html.
 - As I generated each graph from the script and the data, I added it to the website page with a title, a fig number and a small description with my thoughts on it and its implication.
 - outline didnt say "good looking" website so its pretty simplistic.
 - To see some insights from the data, I included them under each graph on the website html page.
